@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Statera Signal — Clinical-Grade Signal Stability Engineering</title>
+  <meta name="description" content="Statera Signal helps medical wearable teams transform noisy sensor data into clinically reliable signals through state-aware filtering, motion artifact reduction, and sensor fusion." />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Statera Signal — Clinical-Grade Signal Stability Engineering" />
+  <meta property="og:description" content="Transforming noisy sensor data into clinically reliable signals for medical wearables." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="wrap">
+    <nav class="nav">
+      <div class="brand" aria-label="Statera Signal">Statera <span>Signal</span></div>
+      <div class="nav-actions">
+        <a class="link" href="#services">Services</a>
+        <a class="link" href="#process">Process</a>
+        <a class="btn" href="#contact">Request an Audit</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <p class="eyebrow">Clinical-Grade Signal Stability Engineering</p>
+      <h1>Signal stability for medical wearables — without hype.</h1>
+      <p class="lead">
+        We help R&amp;D and product teams transform noisy sensor streams into <strong>clinically reliable signals</strong>
+        through <strong>state-aware filtering</strong> (Kalman/UKF), <strong>motion artifact reduction</strong>, and <strong>sensor fusion</strong>.
+      </p>
+
+      <div class="cta">
+        <a class="btn" href="#contact">Request a Signal Stability Audit</a>
+        <a class="btn ghost" href="#services">What we do</a>
+      </div>
+
+      <div class="chips" role="list" aria-label="Capabilities">
+        <span class="chip" role="listitem">Motion artifact reduction</span>
+        <span class="chip" role="listitem">State estimation (Kalman/UKF)</span>
+        <span class="chip" role="listitem">IMU + biosignal fusion</span>
+        <span class="chip" role="listitem">Embedded-ready pipelines</span>
+      </div>
+
+      <div class="note">
+        Engineering services for R&amp;D and product teams. Validation-oriented. Not a medical device.
+      </div>
+    </section>
+  </header>
+
+  <main class="wrap">
+    <section class="section" id="problem">
+      <h2>The problem</h2>
+      <p>
+        Wearable biosignals often break under movement: artifacts dominate, drift accumulates, and noise-driven events increase.
+        Clinical-grade performance requires more than smoothing — it requires <strong>state-aware models</strong> and <strong>reproducible validation</strong>.
+      </p>
+      <ul class="bullets">
+        <li>Motion-induced artifacts (PPG/ECG/IMU)</li>
+        <li>Drift and bias accumulation (IMU)</li>
+        <li>Unstable HR/RR under activity</li>
+        <li>Noise-driven false events</li>
+      </ul>
+    </section>
+
+    <section class="section" id="services">
+      <div class="grid">
+        <article class="card">
+          <h3>Clinical Signal Stability Audit</h3>
+          <p class="muted">
+            Fixed-scope entry package to identify instability drivers and define a concrete filtering + validation plan.
+          </p>
+          <ul class="bullets">
+            <li>Noise characterization &amp; artifact mapping</li>
+            <li>State-space modeling strategy</li>
+            <li>Filter architecture proposal</li>
+            <li>Validation metrics (RMSE, variance, latency)</li>
+          </ul>
+          <div class="card-footer">
+            <span class="tag">Fast start</span>
+            <a class="smalllink" href="#contact">Request scope →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Implementation &amp; Optimization</h3>
+          <p class="muted">
+            We implement and optimize filtering pipelines for production constraints and reliability under motion.
+          </p>
+          <ul class="bullets">
+            <li>Kalman / UKF pipelines</li>
+            <li>IMU + biosignal fusion</li>
+            <li>Embedded-ready design (compute/latency)</li>
+            <li>Test harness &amp; reporting</li>
+          </ul>
+          <div class="card-footer">
+            <span class="tag">Production-ready</span>
+            <a class="smalllink" href="#contact">Talk engineering →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <h2>How we work</h2>
+      <div class="grid3">
+        <article class="card mini">
+          <h3>1) Diagnose</h3>
+          <p class="muted">We analyze raw streams and identify dominant sources of instability.</p>
+        </article>
+        <article class="card mini">
+          <h3>2) Model</h3>
+          <p class="muted">We propose a state-space model aligned with sensors, motion, and constraints.</p>
+        </article>
+        <article class="card mini">
+          <h3>3) Validate</h3>
+          <p class="muted">We quantify improvements with reproducible metrics and transparent reporting.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="targets">
+      <h2>Typical engineering targets</h2>
+      <p class="muted">Illustrative targets (not guarantees). Final metrics depend on sensors, sampling, and motion conditions.</p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="statnum"><span class="count" data-target="30">0</span><span class="suffix">%</span></div>
+          <div class="statlabel">Stability improvement under motion (target)</div>
+        </div>
+        <div class="stat">
+          <div class="statnum"><span class="count" data-target="25">0</span><span class="suffix">%</span></div>
+          <div class="statlabel">Noise variance reduction (target)</div>
+        </div>
+        <div class="stat">
+          <div class="statnum"><span class="count" data-target="20">0</span><span class="suffix">%</span></div>
+          <div class="statlabel">Fewer noise-driven events (target)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="trust">
+      <h2>Technical focus</h2>
+      <div class="grid">
+        <article class="card mini">
+          <h3>Methods</h3>
+          <ul class="bullets">
+            <li>State-space modeling</li>
+            <li>Bayesian filtering (Kalman/UKF)</li>
+            <li>Sensor fusion (IMU + biosignals)</li>
+          </ul>
+        </article>
+
+        <article class="card mini">
+          <h3>Validation</h3>
+          <ul class="bullets">
+            <li>RMSE / variance / latency</li>
+            <li>Outlier/artefact robustness</li>
+            <li>Reproducible evaluation scripts</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Request a Signal Stability Audit</h2>
+      <p class="muted">
+        Send a brief description of your device, signals, sampling rate, and motion conditions. We’ll respond with a suggested audit scope.
+      </p>
+
+      <div class="contact">
+        <div class="form">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" disabled />
+          </label>
+          <label>
+            Company
+            <input type="text" placeholder="Company / project" disabled />
+          </label>
+          <label>
+            Signals measured
+            <input type="text" placeholder="PPG, ECG, IMU, ..." disabled />
+          </label>
+          <label>
+            What’s unstable today?
+            <textarea placeholder="Describe artifacts, drift, false events..." disabled></textarea>
+          </label>
+          <div class="formhint">
+            This is a visual placeholder. For now, use email (fastest). You can replace with a real form later (Tally/Formspree).
+          </div>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn" href="mailto:hello@staterasignal.com?subject=Signal%20Stability%20Audit%20Request&body=Device%3A%0ASignals%3A%0ASampling%20rate%3A%0AMotion%20conditions%3A%0AWhat%E2%80%99s%20unstable%20today%3A%0A">Email hello@staterasignal.com</a>
+          <a class="btn ghost" href="#services">Review services</a>
+          <p class="muted small">
+            Prefer a call? Email with your timezone and 2–3 time windows.
+          </p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div>© <span id="year"></span> Statera Signal</div>
+        <div class="footerlinks">
+          <a href="#" aria-disabled="true">Privacy Policy</a>
+          <a href="#" aria-disabled="true">Imprint / Legal</a>
+        </div>
+        <div class="disclaimer">
+          Statera Signal provides engineering services only. Not a medical device. No medical advice.
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
